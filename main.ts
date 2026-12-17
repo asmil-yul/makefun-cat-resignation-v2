@@ -17,6 +17,7 @@ if (words > 25 || letter.length > 200 || letter.includes("\n")) {
 }
 
 // Tested from / with MAKEFUN_OUTPUT_DIR set: 20 words, 122 chars.
+// Re-tested in the v2 repository; entry text unchanged.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), letter + "\n", "utf8");
